@@ -139,12 +139,12 @@ pytest tests
   hacs.json minimum HA corrected to 2024.12.0 (required by the reconfigure helpers and the OptionsFlow.config_entry property; the 2024.11 claim from 0.1.5 never actually landed — fixed now)
 
 ### 0.1.4
-- 第五轮审查收尾：关灯回滚模式守卫、services 三语同步等  
-  Fifth review round: off-rollback mode guards, services i18n sync, etc.
+- 关灯回滚模式守卫、services 三语同步等  
+  Off-rollback mode guards, services i18n sync, etc.
 
 ### 0.1.3
 
-- 第三、四轮审查修复：多区校准互斥（他区闭环自动暂停并在校准后恢复）、校准基线在灯灭时改用现读数、外部开灯自动接管、校准中关灯意图保留、`async_extract_entity_ids` 新签名兼容、恢复灯未知亮度不再打满、调光失败档作弃点、非整除步长补 100% 档。
+- 多区校准互斥（他区闭环自动暂停并在校准后恢复）、校准基线在灯灭时改用现读数、外部开灯自动接管、校准中关灯意图保留、`async_extract_entity_ids` 新签名兼容、恢复灯未知亮度不再打满、调光失败档作弃点、非整除步长补 100% 档。
 
 ### 0.1.2 / 0.1.1
 
